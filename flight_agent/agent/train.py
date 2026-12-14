@@ -36,7 +36,6 @@ def play_flight(model):
         
     rewards.append(LOST)
     return rewards,probs,game.score
-play_flight(model=model)
 
 def future_rewards(rewards:list[float]):
     
@@ -47,6 +46,16 @@ def future_rewards(rewards:list[float]):
         rrewards.append(total)
     return [*reversed(rrewards)]
 
+
+def train_model(model,optimizer,rounds):
+    model.train()
+    for i in range(rounds):
+        rewards,prob,result = play_flight(model)
+        reward_to_go = future_rewards(rewards)
+        loss = -(torch.tensor(reward_to_go) *torch.stack(prob).squeeze()).sum()
+        optimizer.zero_grad()
+        loss.backward()
+        optimizer.step()
 
     
 
