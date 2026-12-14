@@ -14,7 +14,7 @@ SUCCESS = 0.7
 model = NN()
 device = torch.device("cuda") if torch.cuda.is_available() else torch.device("cpu")
 
-def play_flight():
+def play_flight(model):
     probs:list[torch.Tensor] = []
     rewards:list[float] = []
     game = FlightGame()
@@ -34,8 +34,20 @@ def play_flight():
             rewards.append(FLIGHT)
         probs.append(out.log_prob(move))
         
-    print(game.score)
     rewards.append(LOST)
+    return rewards,probs,game.score
+play_flight(model=model)
+
+def future_rewards(rewards:list[float]):
+    
+    rrewards:list[float] = []
+    total = 0.0
+    for reward in reversed(rewards):
+        total += reward
+        rrewards.append(total)
+    return [*reversed(rrewards)]
+
+
     
 
 
