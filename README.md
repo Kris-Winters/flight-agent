@@ -73,4 +73,4 @@ I'll test both agents on the same courses, using seeds held back from training. 
 
 ## AI Use
 
-AI made the game environment.
+Claude Opus 5.5 made the game environment.

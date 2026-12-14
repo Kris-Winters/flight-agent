@@ -1,15 +1,13 @@
 import torch
 from torch import nn
-import flight_agent.agent.state as state 
-from flight_agent.game import FlightGame
-
-game = FlightGame()
+import torch.nn.functional as F
 
 
-linear_layer = nn.Linear(in_features=5,out_features=1)
+class NN(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.layer1 = nn.Linear(in_features=5,out_features=1)
 
-input = torch.tensor(state.give_state(game.get_state()), dtype=torch.float32)
-
-print(linear_layer(input))
-
-
+    def forward(self, x):
+        x = F.sigmoid(self.layer1(x))
+        return x
