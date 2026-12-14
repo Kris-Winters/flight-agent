@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 48" width="768" height="144" shape-rendering="crispEdges">
+  <title>Flight Agent — Alpine flight</title>
+  <defs>
+    <g id="swift">
+      <path fill="#152946" d="M7 0h2v1h-2zM11 0h2v1h-2zM7 1h1v1h-1zM9 1h2v1h-2zM12 1h1v1h-1zM8 2h1v1h-1zM12 2h1v1h-1zM14 2h2v1h-2zM6 3h2v1h-2zM12 3h2v1h-2zM16 3h1v1h-1zM5 4h1v1h-1zM16 4h2v1h-2zM4 5h1v1h-1zM18 5h1v1h-1zM3 6h1v1h-1zM15 6h1v1h-1zM18 6h1v1h-1zM0 7h2v1h-2zM3 7h1v1h-1zM14 7h2v1h-2zM18 7h1v1h-1zM0 8h1v1h-1zM2 8h2v1h-2zM14 8h2v1h-2zM18 8h2v1h-2zM1 9h1v1h-1zM4 9h1v1h-1zM16 9h2v1h-2zM21 9h1v1h-1zM2 10h2v1h-2zM17 10h3v1h-3zM2 11h1v1h-1zM5 11h1v1h-1zM18 11h1v1h-1zM1 12h2v1h-2zM5 12h2v1h-2zM17 12h1v1h-1zM3 13h2v1h-2zM7 13h2v1h-2zM15 13h2v1h-2zM9 14h6v1h-6z"/>
+      <path fill="#4344a2" d="M8 1h1v1h-1zM11 1h1v1h-1zM1 8h1v1h-1zM4 8h1v1h-1zM5 9h1v1h-1zM4 10h2v1h-2zM6 11h1v1h-1zM3 12h2v1h-2zM7 12h2v1h-2zM9 13h1v1h-1z"/>
+      <path fill="#3370d4" d="M9 2h3v1h-3zM8 3h3v1h-3zM6 4h2v1h-2zM5 5h1v1h-1zM16 5h2v1h-2zM4 6h2v1h-2zM4 7h3v1h-3zM5 8h3v1h-3zM2 9h2v1h-2zM6 9h2v1h-2zM6 10h2v1h-2zM3 11h2v1h-2zM7 11h2v1h-2zM9 12h1v1h-1zM10 13h1v1h-1z"/>
+      <path fill="#39d5e0" d="M11 3h1v1h-1zM14 3h2v1h-2zM8 4h8v1h-8zM6 5h4v1h-4zM14 5h2v1h-2zM6 6h3v1h-3zM7 7h2v1h-2zM8 8h2v1h-2zM8 9h3v1h-3zM8 10h1v1h-1zM9 11h1v1h-1zM10 12h1v1h-1z"/>
+      <path fill="#a4fff3" d="M10 5h4v1h-4zM9 6h2v1h-2zM14 6h1v1h-1zM9 7h1v1h-1z"/>
+      <path fill="#fff9dc" d="M11 6h3v1h-3zM16 6h2v1h-2zM10 7h4v1h-4zM16 7h2v1h-2zM10 8h4v1h-4zM16 8h2v1h-2zM11 9h5v1h-5zM9 10h8v1h-8zM10 11h6v1h-6zM11 12h4v1h-4z"/>
+      <path fill="#ffb636" d="M18 9h3v1h-3z"/>
+      <path fill="#ffda83" d="M16 11h2v1h-2zM15 12h2v1h-2zM11 13h4v1h-4z"/>
+      <path fill="#152946" d="M5 7h4v1h-4zM3 8h2v1h-2zM9 8h1v1h-1zM2 9h1v1h-1zM9 9h1v1h-1zM1 10h1v1h-1zM8 10h1v1h-1zM1 11h1v1h-1zM7 11h1v1h-1zM2 12h2v1h-2zM6 12h1v1h-1zM4 13h2v1h-2z"/>
+      <path fill="#39d5e0" d="M5 8h2v1h-2zM3 9h3v1h-3zM2 10h1v1h-1z"/>
+      <path fill="#a4fff3" d="M7 8h2v1h-2z"/>
+      <path fill="#3370d4" d="M6 9h3v1h-3zM3 10h2v1h-2zM6 10h2v1h-2zM2 11h2v1h-2z"/>
+      <path fill="#4344a2" d="M5 10h1v1h-1zM4 11h3v1h-3zM4 12h2v1h-2z"/>
+    </g>
+    <g id="glint">
+      <path fill="#fffbd4" d="M2 0h1v2h2v1H3v2H2V3H0V2h2z"/>
+    </g>
+    <g id="cloud">
+      <path fill="#fffcea" d="M0 9h3V7h5V5h2V2h3V0h6v1h2v2h2v3h4V5h4v2h2v2h4v2H0z"/>
+      <path fill="#c8f4f4" d="M0 10h8V9h5V8h4V6h3V5h2v2h-1v1h6v1h5V8h1v1h4v2H0z"/>
+      <path fill="#d6fbf9" d="M-3 12h13v1H-3zM28 12h12v1H28z"/>
+    </g>
+    <g id="summit">
+      <path fill="#80d7e5" d="M0 25v-3h4v-3h3v-2h3v-3h3v-3h4V8h3V5h3V2h2V0h4v2h2v3h3v3h3v3h3v3h3v3h4v3h4v3h5v3H0z"/>
+      <path fill="#5cbad9" d="M26 3h3v2h5v3h3v3h3v3h3v3h4v3h4v3h5v3H32v-3h-3v-4h-3v-2h6v-2h-4v-3h-4V9h2z"/>
+      <path fill="#ecffef" d="M13 11h4V8h3V5h3V2h2V0h4v2h2v3h3v3h3v3h-5V9h-3V7h-3v2h-3v3h-3V9h-2v2z"/>
+      <path fill="#b2eff1" d="M27 1h2v1h2v3h3v3h3v3h-3V9h-2V8h-2V6h-3z"/>
+    </g>
+    <g id="pine">
+      <path fill="#277b91" d="M3 0h1v2h1v2h1v1H5v1h1v1h1v2H0V7h1V6h1V5H1V4h1V2h1z"/>
+      <path fill="#389b9d" d="M3 1h1v3H2V3h1zM1 7h1V6h2v1H3v1H1z"/>
+    </g>
+    <g id="stone">
+      <rect x="0" y="0" width="12" height="8" fill="#152946"/>
+      <rect x="1" y="0" width="10" height="7" fill="#40547a"/>
+      <rect x="1" y="0" width="7" height="6" fill="#7188a5"/>
+      <path fill="#a5baca" d="M1 0h7v1H3v4H1zM9 0h2v1H9z"/>
+      <path fill="#526b8b" d="M5 4h2v1H5zM4 5h1v1H4zM9 3h2v2H9z"/>
+    </g>
+    <g id="moss">
+      <path fill="#152946" d="M0 0h16v6h-2v3h-3V7H8v1H6v3H3V7H0z"/>
+      <path fill="#178064" d="M1 1h14v4h-2v3h-1V5H7v2H5v3H4V6H1z"/>
+      <path fill="#62c64c" d="M1 1h13v2h-2v1h-2V3H6v2H3V4H1z"/>
+      <path fill="#d1ed6a" d="M1 1h8v1H4v1H1zM11 1h3v1h-3z"/>
+    </g>
+  </defs>
+  <rect x="0" y="0" width="256" height="48" fill="#56bbef"/>
+  <rect x="0" y="8" width="256" height="40" fill="#62c9f4"/>
+  <rect x="0" y="16" width="256" height="32" fill="#76d8f6"/>
+  <rect x="0" y="24" width="256" height="24" fill="#8de1f6"/>
+  <rect x="0" y="32" width="256" height="16" fill="#b7eef5"/>
+  <use xlink:href="#cloud" transform="translate(-10 9)"/>
+  <use xlink:href="#cloud" transform="translate(22 22)"/>
+  <use xlink:href="#cloud" transform="translate(54 2)"/>
+  <use xlink:href="#cloud" transform="translate(77 22)"/>
+  <use xlink:href="#cloud" transform="translate(111 5)"/>
+  <use xlink:href="#cloud" transform="translate(145 23)"/>
+  <use xlink:href="#cloud" transform="translate(175 1)"/>
+  <use xlink:href="#cloud" transform="translate(202 16)"/>
+  <use xlink:href="#cloud" transform="translate(238 4)"/>
+  <use xlink:href="#summit" transform="translate(-28 30)"/>
+  <use xlink:href="#summit" transform="translate(11 27)"/>
+  <use xlink:href="#summit" transform="translate(50 34)"/>
+  <use xlink:href="#summit" transform="translate(89 36)"/>
+  <use xlink:href="#summit" transform="translate(128 32)"/>
+  <use xlink:href="#summit" transform="translate(167 32)"/>
+  <use xlink:href="#summit" transform="translate(206 25)"/>
+  <use xlink:href="#summit" transform="translate(245 30)"/>
+  <path fill="#46abb7" d="M0 41V41H3V41H6V41H9V42H12V42H15V43H18V44H21V44H24V44H27V43H30V43H33V42H36V42H39V42H42V43H45V44H48V44H51V45H54V45H57V45H60V44H63V43H66V42H69V41H72V40H75V40H78V40H81V41H84V43H87V44H90V45H93V46H96V46H99V46H102V45H105V44H108V42H111V41H114V41H117V41H120V41H123V42H126V43H129V43H132V44H135V44H138V44H141V43H144V43H147V42H150V42H153V42H156V43H159V44H162V45H165V45H168V45H171V45H174V44H177V43H180V41H183V40H186V40H189V40H192V40H195V42H198V43H201V44H204V46H207V46H210V46H213V46H216V45H219V43H222V42H225V41H228V41H231V41H234V41H237V42H240V43H243V44H246V44H249V44H252V43H255V43H256V48H0z"/>
+  <use xlink:href="#pine" transform="translate(-4 44)"/>
+  <use xlink:href="#pine" transform="translate(1 42)"/>
+  <use xlink:href="#pine" transform="translate(6 39)"/>
+  <use xlink:href="#pine" transform="translate(11 43)"/>
+  <use xlink:href="#pine" transform="translate(16 44)"/>
+  <use xlink:href="#pine" transform="translate(21 45)"/>
+  <use xlink:href="#pine" transform="translate(26 42)"/>
+  <use xlink:href="#pine" transform="translate(31 43)"/>
+  <use xlink:href="#pine" transform="translate(36 45)"/>
+  <use xlink:href="#pine" transform="translate(41 44)"/>
+  <use xlink:href="#pine" transform="translate(46 44)"/>
+  <use xlink:href="#pine" transform="translate(51 42)"/>
+  <use xlink:href="#pine" transform="translate(56 39)"/>
+  <use xlink:href="#pine" transform="translate(61 43)"/>
+  <use xlink:href="#pine" transform="translate(66 44)"/>
+  <use xlink:href="#pine" transform="translate(71 45)"/>
+  <use xlink:href="#pine" transform="translate(76 42)"/>
+  <use xlink:href="#pine" transform="translate(81 43)"/>
+  <use xlink:href="#pine" transform="translate(86 45)"/>
+  <use xlink:href="#pine" transform="translate(91 44)"/>
+  <use xlink:href="#pine" transform="translate(96 44)"/>
+  <use xlink:href="#pine" transform="translate(101 42)"/>
+  <use xlink:href="#pine" transform="translate(106 39)"/>
+  <use xlink:href="#pine" transform="translate(111 43)"/>
+  <use xlink:href="#pine" transform="translate(116 44)"/>
+  <use xlink:href="#pine" transform="translate(121 45)"/>
+  <use xlink:href="#pine" transform="translate(126 42)"/>
+  <use xlink:href="#pine" transform="translate(131 43)"/>
+  <use xlink:href="#pine" transform="translate(136 45)"/>
+  <use xlink:href="#pine" transform="translate(141 44)"/>
+  <use xlink:href="#pine" transform="translate(146 44)"/>
+  <use xlink:href="#pine" transform="translate(151 42)"/>
+  <use xlink:href="#pine" transform="translate(156 39)"/>
+  <use xlink:href="#pine" transform="translate(161 43)"/>
+  <use xlink:href="#pine" transform="translate(166 44)"/>
+  <use xlink:href="#pine" transform="translate(171 45)"/>
+  <use xlink:href="#pine" transform="translate(176 42)"/>
+  <use xlink:href="#pine" transform="translate(181 43)"/>
+  <use xlink:href="#pine" transform="translate(186 45)"/>
+  <use xlink:href="#pine" transform="translate(191 44)"/>
+  <use xlink:href="#pine" transform="translate(196 44)"/>
+  <use xlink:href="#pine" transform="translate(201 42)"/>
+  <use xlink:href="#pine" transform="translate(206 39)"/>
+  <use xlink:href="#pine" transform="translate(211 43)"/>
+  <use xlink:href="#pine" transform="translate(216 44)"/>
+  <use xlink:href="#pine" transform="translate(221 45)"/>
+  <use xlink:href="#pine" transform="translate(226 42)"/>
+  <use xlink:href="#pine" transform="translate(231 43)"/>
+  <use xlink:href="#pine" transform="translate(236 45)"/>
+  <use xlink:href="#pine" transform="translate(241 44)"/>
+  <use xlink:href="#pine" transform="translate(246 44)"/>
+  <use xlink:href="#pine" transform="translate(251 42)"/>
+  <use xlink:href="#stone" transform="translate(12 8)"/>
+  <use xlink:href="#stone" transform="translate(12 0)"/>
+  <use xlink:href="#stone" transform="translate(12 42)"/>
+  <rect x="10" y="8" width="16" height="5" fill="#152946"/>
+  <rect x="11" y="9" width="14" height="3" fill="#465579"/>
+  <rect x="11" y="9" width="10" height="2" fill="#8293ae"/>
+  <rect x="11" y="9" width="2" height="2" fill="#bcd4d8"/>
+  <use xlink:href="#moss" transform="translate(10 38)"/>
+  <path fill="#157353" d="M12 9h3v5h-1v2h-1V12h-1zM21 9h2v2h-2z"/>
+  <rect x="12" y="9" width="2" height="3" fill="#74cc44"/>
+  <rect x="13" y="13" width="1" height="1" fill="#b6ed6b"/>
+  <use xlink:href="#stone" transform="translate(232 5)"/>
+  <use xlink:href="#stone" transform="translate(232 -3)"/>
+  <use xlink:href="#stone" transform="translate(232 39)"/>
+  <use xlink:href="#stone" transform="translate(232 47)"/>
+  <rect x="230" y="5" width="16" height="5" fill="#152946"/>
+  <rect x="231" y="6" width="14" height="3" fill="#465579"/>
+  <rect x="231" y="6" width="10" height="2" fill="#8293ae"/>
+  <rect x="231" y="6" width="2" height="2" fill="#bcd4d8"/>
+  <use xlink:href="#moss" transform="translate(230 35)"/>
+  <path fill="#157353" d="M232 6h3v5h-1v2h-1V9h-1zM241 6h2v2h-2z"/>
+  <rect x="232" y="6" width="2" height="3" fill="#74cc44"/>
+  <rect x="233" y="10" width="1" height="1" fill="#b6ed6b"/>
+  <use xlink:href="#swift" transform="translate(31 8) scale(2)"/>
+  <g transform="translate(82 16)">
+  <g transform="translate(0 3)"><path fill="#30416f" d="M-2 -2h20v2h-20zM22 -2h50v2h-50zM80 -2h10v2h-10zM92 -2h28v2h-28zM122 -2h18v2h-18zM-2 0h20v2h-20zM22 0h50v2h-50zM78 0h62v2h-62zM-2 2h20v2h-20zM22 2h50v2h-50zM78 2h62v2h-62zM-2 4h20v2h-20zM22 4h50v2h-50zM78 4h62v2h-62zM-2 6h20v2h-20zM24 6h46v2h-46zM78 6h60v2h-60zM-2 8h72v2h-72zM78 8h60v2h-60zM-2 10h8v2h-8zM10 10h60v2h-60zM78 10h60v2h-60zM-2 12h8v2h-8zM10 12h60v2h-60zM78 12h60v2h-60zM-2 14h8v2h-8zM10 14h60v2h-60zM78 14h42v2h-42zM122 14h16v2h-16z"/></g>
+  <path fill="#152946" d="M-2 -2h20v2h-20zM22 -2h50v2h-50zM80 -2h10v2h-10zM92 -2h28v2h-28zM122 -2h18v2h-18zM-2 0h20v2h-20zM22 0h50v2h-50zM78 0h62v2h-62zM-2 2h20v2h-20zM22 2h50v2h-50zM78 2h62v2h-62zM-2 4h20v2h-20zM22 4h50v2h-50zM78 4h62v2h-62zM-2 6h20v2h-20zM24 6h46v2h-46zM78 6h60v2h-60zM-2 8h72v2h-72zM78 8h60v2h-60zM-2 10h8v2h-8zM10 10h60v2h-60zM78 10h60v2h-60zM-2 12h8v2h-8zM10 12h60v2h-60zM78 12h60v2h-60zM-2 14h8v2h-8zM10 14h60v2h-60zM78 14h42v2h-42zM122 14h16v2h-16z"/>
+  <path fill="#fffce2" d="M0 0h10v2h-10zM12 0h4v2h-4zM24 0h10v2h-10zM38 0h8v2h-8zM48 0h4v2h-4zM54 0h4v2h-4zM60 0h10v2h-10zM82 0h6v2h-6zM94 0h8v2h-8zM104 0h10v2h-10zM116 0h2v2h-2zM124 0h2v2h-2zM128 0h10v2h-10zM0 2h10v2h-10zM12 2h4v2h-4zM24 2h10v2h-10zM36 2h10v2h-10zM48 2h4v2h-4zM54 2h4v2h-4zM60 2h10v2h-10zM80 2h10v2h-10zM92 2h10v2h-10zM104 2h10v2h-10zM116 2h4v2h-4zM124 2h2v2h-2zM128 2h10v2h-10zM0 4h4v2h-4zM12 4h4v2h-4zM26 4h6v2h-6zM36 4h4v2h-4zM48 4h4v2h-4zM54 4h4v2h-4zM62 4h6v2h-6zM80 4h4v2h-4zM86 4h4v2h-4zM92 4h4v2h-4zM104 4h4v2h-4zM116 4h6v2h-6zM124 4h2v2h-2zM130 4h6v2h-6zM0 6h8v2h-8zM12 6h4v2h-4zM26 6h6v2h-6zM36 6h4v2h-4zM42 6h4v2h-4zM48 6h10v2h-10zM62 6h6v2h-6zM80 6h4v2h-4zM86 6h4v2h-4zM92 6h4v2h-4zM98 6h4v2h-4zM104 6h8v2h-8zM116 6h10v2h-10zM130 6h6v2h-6z"/>
+  <path fill="#fff099" d="M0 8h4v2h-4zM12 8h4v2h-4zM26 8h6v2h-6zM36 8h4v2h-4zM44 8h2v2h-2zM48 8h4v2h-4zM54 8h4v2h-4zM62 8h6v2h-6zM80 8h10v2h-10zM92 8h4v2h-4zM100 8h2v2h-2zM104 8h4v2h-4zM116 8h2v2h-2zM120 8h6v2h-6zM130 8h6v2h-6z"/>
+  <path fill="#ffc450" d="M0 10h4v2h-4zM12 10h10v2h-10zM24 10h10v2h-10zM36 10h10v2h-10zM48 10h4v2h-4zM54 10h4v2h-4zM62 10h6v2h-6zM80 10h4v2h-4zM86 10h4v2h-4zM92 10h10v2h-10zM104 10h10v2h-10zM116 10h2v2h-2zM122 10h4v2h-4zM130 10h6v2h-6zM0 12h4v2h-4zM12 12h10v2h-10zM24 12h10v2h-10zM38 12h8v2h-8zM48 12h4v2h-4zM54 12h4v2h-4zM62 12h6v2h-6zM80 12h4v2h-4zM86 12h4v2h-4zM94 12h8v2h-8zM104 12h10v2h-10zM116 12h2v2h-2zM124 12h2v2h-2zM130 12h6v2h-6z"/>
+  </g>
+  <use xlink:href="#glint" transform="translate(27 14)"/>
+  <use xlink:href="#glint" transform="translate(69 32)"/>
+  <use xlink:href="#glint" transform="translate(77 7)"/>
+  <use xlink:href="#glint" transform="translate(155 36)"/>
+  <use xlink:href="#glint" transform="translate(216 9)"/>
+  <use xlink:href="#glint" transform="translate(222 30)"/>
+</svg>
