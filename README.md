@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="docs/images/banner.svg" width="640" alt="Flight Agent — a blue pixel bird flying through mountain ruins">
 
@@ -20,7 +20,7 @@ A little bird flies forward on its own. The agent has two choices each frame —
 
 ## Project Status
 
-**In development.** I've outlined the game and the training plan. The first milestone is a playable version with manual controls.
+**In development.** The game has manual controls and can also run without a window. The neural network and training loop are still to come.
 
 ## Preview
 
@@ -39,22 +39,31 @@ In these sketches, the dotted line shows the bird's path. A flap gives it a quic
 
 ## Tech Stack
 
-| Purpose | Planned technology |
+| Purpose | Technology |
 | --- | --- |
-| Game and training | Python 3.13 |
+| Game logic | Python 3.13 |
 | Graphics and controls | Pygame |
 
 ## Getting Started
 
-Clone the project and create a virtual environment in PowerShell.
+Run these commands in PowerShell to install Pygame in the project's virtual environment.
 
 ```powershell
 git clone https://github.com/Kris-Winters/flight-agent.git
 cd flight-agent
 py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-The game and training scripts are still to come.
+Launch the game from the project folder.
+
+```powershell
+.\.venv\Scripts\python.exe play.py
+```
+
+Press **Space**, **Up**, **W** or the **left mouse button** to start and flap. Let the bird glide between taps. After a crash, use the same controls to return to the title screen. Press **Esc** or **Q** to quit.
+
+To practice the same course on every restart, add `--seed 7` to the launch command.
 
 ## Evaluations
 
@@ -64,4 +73,4 @@ I'll test both agents on the same courses, using seeds held back from training. 
 
 ## AI Use
 
-AI will build the game environment.
+AI made the game environment.
