@@ -6,13 +6,14 @@ import flight_agent.agent.state as state
 from flight_agent.game import FlightGame
 from flight_agent.agent.nn import NN
 
-FLIGHT = 0.001
-LOST = -0.5
-SUCCESS = 0.7
+FLIGHT = 0.01
+LOST = -0.7
+SUCCESS = 1.0
 
 
 model = NN()
 device = torch.device("cuda") if torch.cuda.is_available() else torch.device("cpu")
+optimizer = torch.optim.Adam(model.parameters(),lr=0.02)
 
 def play_flight(model):
     probs:list[torch.Tensor] = []
@@ -34,7 +35,9 @@ def play_flight(model):
             rewards.append(FLIGHT)
         probs.append(out.log_prob(move))
         
+        
     rewards.append(LOST)
+    print(game.score)
     return rewards,probs,game.score
 
 def future_rewards(rewards:list[float]):
@@ -60,3 +63,4 @@ def train_model(model,optimizer,rounds):
     
 
 
+train_model(model,optimizer,20000)
