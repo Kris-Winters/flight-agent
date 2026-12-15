@@ -8,6 +8,7 @@ game = FlightGame()
 
 
 model = NN()
+model.load_state_dict(torch.load("flight_model.pt"))
 
 while game.done != True:
     input = torch.tensor(state.give_state(game.get_state()), dtype=torch.float32)
