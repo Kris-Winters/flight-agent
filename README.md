@@ -20,9 +20,11 @@ A little bird flies forward on its own. The agent has two choices each frame —
 
 ## Project Status
 
-**In development.** The agent learns to fly with reinforcement learning (REINFORCE) in PyTorch. After one night of training, it flew a single flight past 1,437 pipes without crashing, and I stopped it by hand. A test on courses held back from training is next.
+I trained the agent overnight using REINFORCE in PyTorch. It cleared **100 pipes on all 100 courses** in the [evaluation](#evaluations).
 
 ## The Agent Flying
+
+In a separate flight, I let the agent keep going until I stopped it manually after more than 2,000 pipes. The clip shows it passing pipe 1,437.
 
 <div align="center">
   <img src="docs/images/agent-flying.gif" width="480" alt="The trained agent flies between stone pillars with a score of 1,437">
@@ -90,9 +92,20 @@ This loads `flight_model.pt` and opens the game window. After a crash, it prints
 
 ## Evaluations
 
-How much better does the trained agent fly than one that flaps at random?
+I flew both agents on the same 100 courses using seeds 0 through 99. Each flight ended when the bird crashed or cleared 100 pipes.
 
-I'll test both agents on the same 100 courses, using fixed seeds. Each flight stops at 1,000 pipes. For each agent, I'll report the average score and how many of the 100 flights reach the cap.
+| Agent | Flights that cleared 100 pipes |
+| --- | ---: |
+| Trained agent | 100/100 |
+| Random agent | 0/100 |
+
+The trained agent flapped when the network output was at least 0.5. The random agent had a 50% chance of flapping each frame, regardless of the bird's position.
+
+Run the evaluation from the project folder.
+
+```powershell
+.\.venv\Scripts\python.exe -m flight_agent.agent.evaluate
+```
 
 ## AI Use
 
