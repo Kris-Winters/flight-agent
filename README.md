@@ -20,7 +20,13 @@ A little bird flies forward on its own. The agent has two choices each frame —
 
 ## Project Status
 
-**In development.** The game has manual controls and can also run without a window. The neural network and training loop are still to come.
+**In development.** The agent learns to fly with reinforcement learning (REINFORCE) in PyTorch. After one night of training, it flew a single flight past 1,437 pipes without crashing, and I stopped it by hand. A test on courses held back from training is next.
+
+## The Agent Flying
+
+<div align="center">
+  <img src="docs/images/agent-flying.gif" width="480" alt="The trained agent flies between stone pillars with a score of 1,437">
+</div>
 
 ## Preview
 
@@ -43,10 +49,11 @@ In these sketches, the dotted line shows the bird's path. A flap gives it a quic
 | --- | --- |
 | Game logic | Python 3.13 |
 | Graphics and controls | Pygame |
+| Neural network and training | PyTorch |
 
 ## Getting Started
 
-Run these commands in PowerShell to install Pygame in the project's virtual environment.
+Run these commands in PowerShell to install Pygame, PyTorch and tqdm in the project's virtual environment.
 
 ```powershell
 git clone https://github.com/Kris-Winters/flight-agent.git
@@ -65,11 +72,27 @@ Press **Space**, **Up**, **W** or the **left mouse button** to start and flap. L
 
 To practice the same course on every restart, add `--seed 7` to the launch command.
 
+### Train the agent
+
+```powershell
+.\.venv\Scripts\python.exe -m flight_agent.agent.train
+```
+
+Training saves the model to `flight_model.pt` after every flight, so you can stop it at any time with **Ctrl+C**.
+
+### Watch the agent
+
+```powershell
+.\.venv\Scripts\python.exe -m flight_agent.agent.watch_agent
+```
+
+This loads `flight_model.pt` and opens the game window. After a crash, it prints the score and starts a new flight. Press **Esc** or **Q** to quit.
+
 ## Evaluations
 
-How much better does the trained agent fly than one that picks actions at random?
+How much better does the trained agent fly than one that flaps at random?
 
-I'll test both agents on the same courses, using seeds held back from training. Each gap cleared earns one point. I'll report the average score and how often each agent clears the first gap.
+I'll test both agents on the same 100 courses, using fixed seeds. Each flight stops at 1,000 pipes. For each agent, I'll report the average score and how many of the 100 flights reach the cap.
 
 ## AI Use
 
